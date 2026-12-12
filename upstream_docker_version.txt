@@ -1,1 +1,1 @@
-ruby alpine 5c1b8955c72c
+ruby alpine 28e16c8699fb
